@@ -1,1 +1,7 @@
-# Welcome to the shellm-daemon wiki!
+# Welcome to the daemon wiki!
+
+## Scripts
+- [daemon](daemon)
+
+## Libraries
+- [daemon.sh](daemon.sh)

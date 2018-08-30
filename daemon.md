@@ -1,5 +1,5 @@
-## Name
-**daemon** - wrapper for daemon (see lib/core/daemon)
+## daemon
+wrapper for daemon (see lib/core/daemon)
 
 - [Usage](#usage)
 - [Description](#description)

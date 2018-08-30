@@ -1,5 +1,5 @@
-## Name
-**daemon.sh** - Provide functions to ease creation of daemon scripts.
+## daemon.sh
+Provide functions to ease creation of daemon scripts.
 
 - [Description](#description)
 - [Environment Variables](#environment-variables)
