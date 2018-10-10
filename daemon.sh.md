@@ -41,7 +41,7 @@ before the files are completely moved to the next directory.
 
 ## Environment Variables
 - *`CONSUMED_DIR`*:
-  Path to directory to consume
+  Path to directory to consume.
 - *`WAIT_WHEN_EMPTY`*:
   Time to wait (in seconds) when consumed directory is empty.
 - *`WAIT_WHEN_LOCKED`*:
@@ -49,14 +49,14 @@ before the files are completely moved to the next directory.
 
 ## Functions
 ### `sha STRING`
-Compute sha256sum of string
+Compute sha256sum of string.
 
 #### Arguments
 - **`STRING`**: None
 
 ---
 ### `consumer_lock NAME [DIR]`
-Lock the given item thanks to its name
+Lock the given item thanks to its name.
 
 #### Arguments
 - **`NAME`**: None
@@ -64,7 +64,7 @@ Lock the given item thanks to its name
 
 ---
 ### `consumer_unlock NAME [DIR]`
-Unlock the given item thanks to its name
+Unlock the given item thanks to its name.
 
 #### Arguments
 - **`NAME`**: None
@@ -72,7 +72,7 @@ Unlock the given item thanks to its name
 
 ---
 ### `consumer_locked NAME [DIR]`
-Test if NAME is locked
+Test if NAME is locked.
 
 #### Arguments
 - **`NAME`**: None
@@ -80,7 +80,7 @@ Test if NAME is locked
 
 ---
 ### `consumer_unlocked NAME [DIR]`
-Test if NAME is unlocked
+Test if NAME is unlocked.
 
 #### Arguments
 - **`NAME`**: None
@@ -88,14 +88,14 @@ Test if NAME is unlocked
 
 ---
 ### `consumer_get FILE...`
-Lock then move each given file into consumed directory
+Lock then move each given file into consumed directory.
 
 #### Arguments
 - **`FILE`**: None
 
 ---
 ### `consumer_send DAEMON FILE...`
-Lock then move each given file to consumed directory of DAEMON
+Lock then move each given file to consumed directory of DAEMON.
 
 #### Arguments
 - **`DAEMON`**: None
@@ -103,11 +103,11 @@ Lock then move each given file to consumed directory of DAEMON
 
 ---
 ### `consumer_location`
-Return the path to the consumed directory
+Return the path to the consumed directory.
 
 ---
 ### `consumer_empty [DIR]`
-Test if consumed directory is empty
+Test if consumed directory is empty.
 
 #### Arguments
 - **`DIR`**: None
@@ -118,10 +118,6 @@ Consume (process) file identified by NAME. You must rewrite this function.
 
 #### Arguments
 - **`NAME`**: None
-
----
-### `consumer [params] [command]`
-Main consumer function. Handle arguments, launch the loop.
 
 
 
