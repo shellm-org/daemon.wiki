@@ -52,54 +52,54 @@ before the files are completely moved to the next directory.
 Compute sha256sum of string.
 
 #### Arguments
-- **`STRING`**: None
+- **`STRING`**: String to compute sum for.
 
 ---
 ### `consumer_lock NAME [DIR]`
 Lock the given item thanks to its name.
 
 #### Arguments
-- **`NAME`**: None
-- **`DIR`**: None
+- **`NAME`**: Name of the item to lock.
+- **`DIR`**: Directory in which to create the lock (default to data).
 
 ---
 ### `consumer_unlock NAME [DIR]`
 Unlock the given item thanks to its name.
 
 #### Arguments
-- **`NAME`**: None
-- **`DIR`**: None
+- **`NAME`**: Name of the item to unlock.
+- **`DIR`**: Directory in which to remove the lock (default to data).
 
 ---
 ### `consumer_locked NAME [DIR]`
 Test if NAME is locked.
 
 #### Arguments
-- **`NAME`**: None
-- **`DIR`**: None
+- **`NAME`**: Name of the item to test.
+- **`DIR`**: Directory in which to check the lock (default to data).
 
 ---
 ### `consumer_unlocked NAME [DIR]`
 Test if NAME is unlocked.
 
 #### Arguments
-- **`NAME`**: None
-- **`DIR`**: None
+- **`NAME`**: Name of the item to test.
+- **`DIR`**: Directory in which to check the lock (default to data).
 
 ---
 ### `consumer_get FILE...`
 Lock then move each given file into consumed directory.
 
 #### Arguments
-- **`FILE`**: None
+- **`FILE`**: Single or multiple files to move into consumed directory.
 
 ---
 ### `consumer_send DAEMON FILE...`
 Lock then move each given file to consumed directory of DAEMON.
 
 #### Arguments
-- **`DAEMON`**: None
-- **`FILE`**: None
+- **`DAEMON`**: The daemon to send the files to (into its consumed directory).
+- **`FILE`**: Single or multiple files to move into consumed directory.
 
 ---
 ### `consumer_location`
@@ -110,14 +110,14 @@ Return the path to the consumed directory.
 Test if consumed directory is empty.
 
 #### Arguments
-- **`DIR`**: None
+- **`DIR`**: Directory to check (default to consumed directory).
 
 ---
 ### `consumer_consume NAME`
 Consume (process) file identified by NAME. You must rewrite this function.
 
 #### Arguments
-- **`NAME`**: None
+- **`NAME`**: Name of the file/folder to process.
 
 
 
