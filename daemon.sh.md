@@ -40,11 +40,11 @@ chain. This is done to avoid files being processed by the next consumers
 before the files are completely moved to the next directory.
 
 ## Environment Variables
-- *`consumed_dir`*:
+- *`CONSUMED_DIR`*:
   Path to directory to consume
-- *`empty_wait`*:
+- *`WAIT_WHEN_EMPTY`*:
   Time to wait (in seconds) when consumed directory is empty.
-- *`locked_wait`*:
+- *`WAIT_WHEN_LOCKED`*:
   Time to wait (in seconds) when all items in consumed directory are locked.
 
 ## Functions
@@ -52,54 +52,54 @@ before the files are completely moved to the next directory.
 Compute sha256sum of string
 
 #### Arguments
-- **`STRING`**: String to compute sum for
+- **`STRING`**: None
 
 ---
 ### `consumer_lock NAME [DIR]`
 Lock the given item thanks to its name
 
 #### Arguments
-- **`NAME`**: Name of the item to lock
-- **`DIR`**: Directory in which to create the lock (default to data)
+- **`NAME`**: None
+- **`DIR`**: None
 
 ---
 ### `consumer_unlock NAME [DIR]`
 Unlock the given item thanks to its name
 
 #### Arguments
-- **`NAME`**: Name of the item to unlock
-- **`DIR`**: Directory in which to remove the lock (default to data)
+- **`NAME`**: None
+- **`DIR`**: None
 
 ---
 ### `consumer_locked NAME [DIR]`
 Test if NAME is locked
 
 #### Arguments
-- **`NAME`**: Name of the item to test
-- **`DIR`**: Directory in which to check the lock (default to data)
+- **`NAME`**: None
+- **`DIR`**: None
 
 ---
 ### `consumer_unlocked NAME [DIR]`
 Test if NAME is unlocked
 
 #### Arguments
-- **`NAME`**: Name of the item to test
-- **`DIR`**: Directory in which to check the lock (default to data)
+- **`NAME`**: None
+- **`DIR`**: None
 
 ---
 ### `consumer_get FILE...`
 Lock then move each given file into consumed directory
 
 #### Arguments
-- **`FILE`**: Single or multiple files to move into consumed directory
+- **`FILE`**: None
 
 ---
 ### `consumer_send DAEMON FILE...`
 Lock then move each given file to consumed directory of DAEMON
 
 #### Arguments
-- **`DAEMON`**: The daemon to send the files to (into its consumed directory)
-- **`FILE`**: Single or multiple files to move into consumed directory
+- **`DAEMON`**: None
+- **`FILE`**: None
 
 ---
 ### `consumer_location`
@@ -110,15 +110,20 @@ Return the path to the consumed directory
 Test if consumed directory is empty
 
 #### Arguments
-- **`DIR`**: Directory to check (default to consumed directory)
+- **`DIR`**: None
 
 ---
 ### `consumer_consume NAME`
 Consume (process) file identified by NAME. You must rewrite this function.
 
 #### Arguments
-- **`NAME`**: Name of the file/folder to process
+- **`NAME`**: None
 
 ---
 ### `consumer [params] [command]`
 Main consumer function. Handle arguments, launch the loop.
+
+
+
+---
+*Wiki page generated with [shellman](https://github.com/pawamoy/shellman).*
